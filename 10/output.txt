@@ -1,0 +1,17 @@
+SAMPLE OUTPUT - EXPERIMENT 10: Paging Technique
+================================================
+
+Input:
+Page Size: 10
+Number of Pages: 3
+Frame Numbers: Page 0 -> 2, Page 1 -> 4, Page 2 -> 6
+Logical Address: 25
+
+Output:
+Page Number   : 2
+Offset        : 5
+Frame Number  : 6
+Physical Address : 65
+
+RESULT:
+Paging technique and address translation verified successfully.

@@ -1,0 +1,23 @@
+SAMPLE OUTPUT - EXPERIMENT 14: File Allocation
+===============================================
+
+SEQUENTIAL ALLOCATION:
+Input: Starting Block = 10, Length = 5
+Output:
+Allocated Blocks:
+10 11 12 13 14
+
+INDEXED ALLOCATION:
+Input: Index Block = 5, Blocks = 12 13 14
+Output:
+Index Block : 5
+Allocated Blocks : 12 13 14
+
+LINKED ALLOCATION:
+Input: Blocks = 9 16 3 10 4
+Output:
+Linked Allocation:
+9 --> 16 --> 3 --> 10 --> 4 --> NULL
+
+RESULT:
+Sequential, Indexed, and Linked file allocation strategies verified successfully.

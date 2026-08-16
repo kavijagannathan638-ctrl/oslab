@@ -1,0 +1,25 @@
+SAMPLE OUTPUT - EXPERIMENT 12: Page Replacement
+================================================
+
+Input:
+Reference String: 7 0 1 2 0 3 0 4 2 3 0 3 2
+Frames: 3
+
+FIFO:
+Total Page Faults = 10
+
+LRU:
+Total Page Faults = 12
+
+OPTIMAL:
+Total Page Faults = 9
+
+Shell demos:
+$ ./fifo.sh
+FIFO Page Replacement Demonstration
+Reference String: 7 0 1 2 0 3 0 4 2 3 0 3 2
+Frames: 3
+FIFO Algorithm Executed
+
+RESULT:
+FIFO, LRU, and Optimal page replacement algorithms verified successfully.

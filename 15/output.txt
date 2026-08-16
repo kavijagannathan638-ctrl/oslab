@@ -1,0 +1,41 @@
+SAMPLE OUTPUT - EXPERIMENT 15: Disk Scheduling
+=================================================
+
+FCFS:
+Input:
+Request Queue: 98 183 37 122 14 124 65 67
+Initial Head: 53
+
+Output:
+Total Head Movement = 640
+
+$ ./fcfs.sh
+Total Head Movement = 640
+
+SSTF:
+Input: Same queue, Head = 53
+Output:
+Total Head Movement = 236
+
+$ ./sstf.sh
+SSTF Disk Scheduling Demonstration
+Request Queue : 98 183 37 122 14 124 65 67
+Initial Head Position : 53
+Total Head Movement calculated using SSTF.
+
+SCAN:
+$ ./scan
+SCAN Disk Scheduling
+Initial Head Position : 53
+Head moves towards higher cylinders,
+then reverses direction.
+
+C-SCAN:
+$ ./cscan
+C-SCAN Disk Scheduling
+Initial Head Position : 53
+Head moves in one direction.
+After reaching the end, it returns to the beginning.
+
+RESULT:
+FCFS, SSTF, SCAN, and C-SCAN disk scheduling algorithms verified successfully.

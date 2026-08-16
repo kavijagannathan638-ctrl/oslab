@@ -1,0 +1,37 @@
+SAMPLE OUTPUT - EXPERIMENT 13: File Organization
+=================================================
+
+SEQUENTIAL:
+Enter Register Number: 101
+Enter Name: Arun
+
+Record Details
+Register Number : 101
+Name : Arun
+
+DIRECT (RANDOM):
+Enter Register Number: 102
+Enter Name: Kumar
+
+Record Found
+Reg No : 102
+Name   : Kumar
+
+INDEXED:
+Enter 3 Student Records
+101 Arun
+102 Kumar
+103 Ravi
+Enter Register Number to Search: 102
+
+Record Found
+Reg No : 102
+Name   : Kumar
+
+Shell indexed search:
+$ ./indexed.sh
+Enter Register Number to Search: 101
+101 Arun
+
+RESULT:
+Sequential, Direct, and Indexed file organization verified successfully.
