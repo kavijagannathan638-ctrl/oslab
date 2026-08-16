@@ -1,0 +1,18 @@
+SAMPLE OUTPUT - EXPERIMENT 06: Semaphore
+=========================================
+
+$ ./semaphore_mutex
+Child Process Entering Critical Section
+(3 second delay)
+Child Process Leaving Critical Section
+Parent Process Entering Critical Section
+(3 second delay)
+Parent Process Leaving Critical Section
+
+$ ./semaphore_mutex.sh
+Entering Critical Section
+(5 second delay)
+Leaving Critical Section
+
+RESULT:
+Mutual exclusion using semaphore executed and verified successfully.

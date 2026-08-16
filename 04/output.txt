@@ -1,0 +1,38 @@
+SAMPLE OUTPUT - EXPERIMENT 04: CPU Scheduling
+==============================================
+
+Sample Input (3 processes): Burst Times = 5, 8, 3
+
+FCFS:
+Process  BT  WT  TAT
+P1       5   0   5
+P2       8   5   13
+P3       3   13  16
+
+Average Waiting Time = 6.00
+Average Turnaround Time = 11.33
+
+SJF (sorted by burst time):
+Process  BT  WT  TAT
+P1       3   0   3
+P2       5   3   8
+P3       8   8   16
+
+Average Waiting Time = 3.67
+Average Turnaround Time = 9.00
+
+PRIORITY (sample):
+Process  BT  Priority  WT  TAT
+(same format as manual)
+
+ROUND ROBIN (Time Quantum = 2, BT = 5, 8, 3):
+Process  BT  WT  TAT
+P1       5   5   10
+P2       8   8   16
+P3       3   3   6
+
+Average Waiting Time = 5.33
+Average Turnaround Time = 10.67
+
+RESULT:
+CPU Scheduling algorithms implemented and verified successfully.

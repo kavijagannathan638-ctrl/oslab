@@ -1,0 +1,39 @@
+SAMPLE OUTPUT - EXPERIMENT 01: Windows OS Installation Verification
+=================================================================
+
+C:\Users\Student> hostname
+DESKTOP-OSLAB01
+
+C:\Users\Student> winver
+(Windows Version dialog opens showing Windows 10/11 build information)
+
+C:\Users\Student> ipconfig
+
+Windows IP Configuration
+
+Ethernet adapter Ethernet:
+   IPv4 Address. . . . . . . . . . . : 192.168.1.105
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.1.1
+
+C:\Users\Student> systeminfo | findstr /B /C:"OS Name" /C:"OS Version" /C:"System Type"
+OS Name:                   Microsoft Windows 11 Pro
+OS Version:                10.0.26200 N/A Build 26200
+System Type:               x64-based PC
+
+DISK> list disk
+
+  Disk ###  Status         Size     Free     Dyn  Gpt
+  --------  -------------  -------  -------  ---  ---
+  Disk 0    Online          476 GB  1024 MB        *
+
+C:\Users\Student> slmgr /xpr
+(Windows is permanently activated / License status displayed)
+
+INFERENCE:
+- Windows OS installed successfully using bootable media.
+- System configuration completed.
+- Hardware and network detected correctly.
+
+RESULT:
+Windows Operating System was successfully installed, configured, and verified.

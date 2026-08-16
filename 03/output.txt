@@ -1,0 +1,41 @@
+SAMPLE OUTPUT - EXPERIMENT 03: System Calls
+============================================
+
+PROGRAM 1: fork(), getpid(), wait(), exit()
+--------------------------------------------
+$ ./fork_getpid_wait_exit
+
+CHILD PROCESS
+Child PID : 4521
+Parent PID : 4520
+
+PARENT PROCESS
+Parent PID : 4520
+Parent's Parent PID : 1234
+
+Shell equivalent ($ ./fork_getpid_wait_exit.sh):
+Parent Process ID : 4520
+Child Process ID : 4522
+Parent Process ID : 4520
+Child Process Completed
+
+PROGRAM 2: wait() system call
+------------------------------
+$ ./wait_syscall
+Child Process Running
+(5 second delay)
+Child Process Completed
+Parent Resumes Execution
+
+PROGRAM 3: close() system call
+-------------------------------
+$ ./close_syscall
+File Opened Successfully
+File Closed Successfully
+
+Shell equivalent ($ ./close_syscall.sh):
+File Opened Successfully
+File Closed Successfully
+
+RESULT:
+Process management system calls executed successfully.

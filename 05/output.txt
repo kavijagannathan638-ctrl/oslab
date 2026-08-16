@@ -1,0 +1,14 @@
+SAMPLE OUTPUT - EXPERIMENT 05: IPC
+===================================
+
+$ ./ipc_pipe
+Message received from child: Hello from Child Process
+
+$ ./ipc_pipe.sh
+Hello from Child Process
+
+$ ./ipc_pipe_alt.sh
+Parent Received: Message from Child Process
+
+RESULT:
+IPC using pipe mechanism executed and verified successfully.

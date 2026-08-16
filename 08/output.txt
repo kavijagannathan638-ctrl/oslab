@@ -1,0 +1,26 @@
+SAMPLE OUTPUT - EXPERIMENT 08: Deadlock Detection
+====================================================
+
+Sample Input:
+Processes: 3, Resources: 3
+Allocation Matrix:
+0 1 0
+2 0 0
+3 0 2
+
+Request Matrix:
+0 0 0
+0 0 0
+0 0 0
+
+Available: 3 3 2
+
+Output:
+System is NOT in Deadlock State
+
+(If deadlock exists):
+System is in Deadlock State
+Deadlocked Processes: P2 P3
+
+RESULT:
+Deadlock Detection Algorithm executed and verified successfully.

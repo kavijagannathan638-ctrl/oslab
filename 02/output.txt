@@ -1,0 +1,54 @@
+SAMPLE OUTPUT - EXPERIMENT 02: Shell Programs
+==============================================
+
+1. GREATEST AMONG THREE NUMBERS (greatest.sh)
+Input: 10 25 15
+Output: 25 is greater
+
+2. FACTORIAL (factorial.sh)
+Input: 5
+Output: FACTORIAL OF THE GIVEN NUMBER IS 120
+
+3. SUM OF ODD NUMBERS (oddsum.sh)
+Input: 10
+Output: SUM = 25
+
+4. FIBONACCI SERIES (fibonacci.sh)
+Input: 7
+Output:
+1
+2
+3
+5
+8
+13
+21
+
+5. ARITHMETIC CALCULATOR (calculator.sh)
+Input: a=10, b=5, option=1 (Addition)
+Output: Result = 15
+
+6. LARGEST DIGIT (largestdigit.sh)
+Input: 48291
+Output: THE LARGEST DIGIT OF THE NUMBER: 9
+
+7. PALINDROME CHECK (palindrome.sh)
+Input: madam
+Output: madam is a palindrome
+
+Input: hello
+Output: hello is not a palindrome
+
+8. REVERSE OF NUMBER (reverse.sh)
+Input: 12345
+Output: REVERSE OF THE NUMBER IS 54321
+
+KALI LINUX VERIFICATION:
+$ uname -a
+Linux kali 6.6.0-kali3-amd64 #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux
+
+$ whoami
+kali
+
+RESULT:
+Shell programs and UNIX commands executed and verified successfully.
